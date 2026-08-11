@@ -1,8 +1,8 @@
 # Hi! 👋
 
-Pursuing **MSc Artificial Intelligence** at Queen Mary University of London. I like building tools that make models easier to train, inspect, and reason about! Right now I'm researching whether learned networks can make classical search algorithms smarter.
+I like building tools that make models easier to train, inspect, and reason about!
 
-🔬 **Current research:** Does an RL-trained neural network improve **Monte Carlo Tree Search** when injected at the rollout or leaf-evaluation phase? Testing across structurally different board games: a stochastic multiplayer one (Diamant) and a deterministic 2-player adversarial one (Connect4).
+🔬 **Current research:** Does an RL-trained neural network improve **Monte Carlo Tree Search** when injected at the rollout or leaf-evaluation phase? Testing across structurally different board games like Connect4, Diamant, SushiGo, etc.
 
 ---
 
@@ -34,21 +34,6 @@ Pursuing **MSc Artificial Intelligence** at Queen Mary University of London. I l
 
 ---
 
-### 🧩 What I'm building
-
-**🌲 RL-MCTS** &nbsp;·&nbsp; `Python` `Java` `Gymnasium`
-- PyTAG → TAG bridge: train RL policies in Python, serve them into a Java MCTS framework for evaluation
-- Tuned tournament infrastructure: game-specific MCTS params, metric-reporting game listeners, reproducible logged runs across `BUDGET_TIME` and `BUDGET_FM_CALLS` regimes
-- Cross-game generalization experiments measuring whether a learned critic/policy transfers across game structures
-
----
-
-### 🌱 A bit more
-
-- 🎓 MSc AI @ Queen Mary University of London (expected Sept 2026)
-- 🧠 Past work in generative AI — built a Google Document AI pipeline processing 10,000+ documents, and worked across Vertex AI
-- 📄 Co-authored a peer-reviewed review on AI-driven PCB defect detection (IC3SE-2025)
-- 🎮 Off the clock: Gaming hard games.
 
 
 <!--
